@@ -14,7 +14,7 @@ require (
 	github.com/sebdah/goldie/v2 v2.8.0
 	github.com/sinlov-go/go-http-mock v1.1.0
 	github.com/sinlov-go/unittest-kit v1.2.1
-	github.com/spf13/pflag v1.0.10
+	github.com/spf13/pflag v1.1.0
 	github.com/spf13/viper v1.21.0
 	github.com/stretchr/testify v1.12.1
 	github.com/sv-tools/openapi v0.2.1 // indirect
